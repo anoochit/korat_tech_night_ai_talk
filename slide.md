@@ -11,7 +11,7 @@ style: |
   }
   h1, h2, h3 {
     font-family: 'Inter', sans-serif;
-    color: #20a2ffff;
+    color: rgb(85, 184, 255);
     font-size: 3.4rem;
   }
   a {
@@ -124,6 +124,30 @@ The basic agent components
 
 ---
 
+# Sequential
+
+![](workflow_sequential.png)
+
+---
+
+# Loop
+
+![](workflow_loop.png)
+
+---
+
+# Parallel
+
+![](workflow_parallel.png)
+
+---
+
+# Hierarchy
+
+![](workflow_hierarchy.png)
+
+---
+
 <img src="https://github.com/anoochit/publishing_studio/raw/master/screenshots/screenshot01.jpg" style="max-width: 100%" alt="Publishing Studio Screenshot" />
 
 ---
@@ -136,7 +160,7 @@ The basic agent components
 
 ---
 
-# Core Tooling
+# Tools
 
 - **Plot/Draft** – Content in markdown format.
 - **Compile** – Cookbook templates & auto EPUB/PDF generation.

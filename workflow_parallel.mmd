@@ -1,0 +1,15 @@
+flowchart LR
+
+  subgraph "Parallel Agent Workflow"
+    
+    B["Agent B"]
+    C["Agent C"]
+    E["Agent E"]
+  
+  end
+
+  S(["Start"]) --> A["Agent A"]
+  A --> B["Agent B"] --> D["Agent D"]
+  A --> C["Agent C"] --> D["Agent D"]
+  A --> E["Agent E"] --> D["Agent D"]
+  D["Agent D"] --> End(["End"])
