@@ -38,6 +38,12 @@ style: |
 
 ---
 
+# Download
+
+<center><img src="./images/48f2xdbp-qr.png" alt="QRcode" /></center>
+
+---
+
 # The Self-Publishing Lifecycle
 
 1. **Research & Ideation** – Finding market gaps and planning content
@@ -149,52 +155,62 @@ The basic agent components
 
 ---
 
+### Publishing studio
+
 <img src="https://github.com/anoochit/publishing_studio/raw/master/screenshots/screenshot01.jpg" style="max-width: 100%" alt="Publishing Studio Screenshot" />
 
 ---
 
-# Publishing studio
+# Full Lifecycle
 
-- **Full Lifecycle:** "I want to publish a technical book about 'Building AI Agents with ADK'. Run the full studio lifecycle."
-- **Research Only:** "Research the 'Rust for WebAssembly' market and generate a 10-chapter technical outline in research/outline.md."
-- **Targeted Drafting:** "Based on the existing research/outline.md, draft Chapter 1 and Chapter 2 using the writing sub-agents."
+"I want to publish a technical book about 'Building AI Agents with ADK'. Run the full studio lifecycle."
 
 ---
 
-# Tools
+# Research Only
 
-- **Plot/Draft** – Content in markdown format.
-- **Compile** – Cookbook templates & auto EPUB/PDF generation.
-- **Authoring** – Agent for research, drafting, and image creation.
-- **Publishing** – Full agentic workspace covering research, writing, and marketing.
+"Research the 'Rust for WebAssembly' market and generate a 10-chapter technical outline in research/outline.md."
+
+---
+
+# Targeted Drafting
+
+"Based on the existing research/outline.md, draft Chapter 1 and Chapter 2 using the writing sub-agents."
+
+---
+
+# Core tools
+
+- **Plot/Draft:** Agent for plot/draft content in markdown format.
+- **Authoring:** Agent for research, drafting, image creation, writing, and marketing.
+- **Cookbook generator:** CLI convert markdown to EPUB/PDF.
 
 ---
 
 # Human-AI Collaboration
 
-- **Seamless Integration** – Embedding AI into standard writing workflows.
-- **Iterative Drafting** – Collaborating on drafts to polish prose and style.
-- **Continuous Feedback** – Keeping the human in control as the creative director.
+- **Seamless Integration:** Embedding AI into standard writing workflows.
+- **Iterative Drafting:** Collaborating on drafts to polish prose and style.
+- **Continuous Feedback:** Keeping the human in control as the creative director.
 
 ---
 
 # Transformation
 
-- **Authoring Tools** – Streamlined content refinement, note‑taking, image generation, and marketing support.
-- **Publishing Studio** – ADK‑driven multi‑agent platform that automates research, outlining, drafting, editing, marketing, and analytics.
-- **Agent & Specialized Skills** – Modular sub‑agents equipped with custom skills for dynamic task execution.
+- **Authoring Tools:** Streamlined content refinement, note‑taking, image generation, and marketing support.
+- **Publishing Studio:** ADK‑driven multi‑agent platform that automates research, outlining, drafting, editing, marketing, and analytics.
+- **Agent & Specialized Skills:** Modular sub‑agents equipped with custom skills for dynamic task execution.
 
 ---
 
 # Link
 
 - <https://github.com/anoochit/publishing_studio>
-- <https://github.com/anoochit/cookbook_template>
 - <https://github.com/anoochit/cookbook_generator>
 - <https://linktr.ee/darthdart>
 
 ---
 
-# Download
+# Contact
 
-<center><img src="./images/48f2xdbp-qr.png" alt="QRcode" /></center>
+<center><img src="./images/2s3kp777-qr.png" alt="QRcode" /></center>
