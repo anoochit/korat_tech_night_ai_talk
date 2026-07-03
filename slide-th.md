@@ -21,7 +21,7 @@ style: |
   img[alt="QRcode"] { border: 40px solid white; border-radius:25px}
 ---
 
-# การสร้าง Agentic Workflows ในวงการสิ่งพิมพ์
+# สร้าง Agentic Workflows ในวงการสิ่งพิมพ์
 
 **อนุชิต ชโลธร**
 
@@ -118,7 +118,7 @@ style: |
 
 องค์ประกอบพื้นฐานของ AI Agent
 
-<img src="./images/agent_tools_flow.png">
+![](./images/agent_tools_flow.png)
 
 ---
 
