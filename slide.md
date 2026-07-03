@@ -111,7 +111,7 @@ style: |
 
 The basic agent components
 
-<img src="https://raw.githubusercontent.com/anoochit/korat_tech_night_slide/refs/heads/master/agent_tools_flow.png">
+<img src="./images/agent_tools_flow.png">
 
 ---
 
@@ -126,25 +126,25 @@ The basic agent components
 
 # Sequential
 
-![](workflow_sequential.png)
+![](./images/workflow_sequential.png)
 
 ---
 
 # Loop
 
-![](workflow_loop.png)
+![](./images/workflow_loop.png)
 
 ---
 
 # Parallel
 
-![](workflow_parallel.png)
+![](./images/workflow_parallel.png)
 
 ---
 
 # Hierarchy
 
-![](workflow_hierarchy.png)
+![](./images/workflow_hierarchy.png)
 
 ---
 
@@ -196,4 +196,4 @@ The basic agent components
 
 # Download
 
-<center><img src="./48f2xdbp-qr.png" alt="QRcode" /></center>
+<center><img src="./images/48f2xdbp-qr.png" alt="QRcode" /></center>
