@@ -15,7 +15,8 @@ style: |
     font-size: 3.4rem;
   }
   a {
-    color: #60a5fa;
+    color: rgb(85, 184, 255);
+    style: 
   }
   img[alt="QRcode"] { border: 40px solid white; border-radius:25px}
 ---
