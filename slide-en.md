@@ -155,6 +155,17 @@ The basic agent components
 
 ---
 
+# Google Agent Development Kit (ADK)
+
+*A framework for building reliable, production-grade, and observable AI Agents.*
+
+- **Structured Orchestration** – Native support for deterministic agent workflows (Sequential, Loop, Parallel, Hierarchy).
+- **Robust Tooling & State** – Declarative tool definitions with strict schema validation and managed execution state.
+- **Built-in Observability** – End-to-end tracing, prompt-response logging, and evaluation metrics for quality control.
+- **Enterprise-Ready Runtime** – Deploys effortlessly as secure, scalable microservices (Cloud Run / GKE).
+
+---
+
 ### Publishing studio
 
 <img src="https://github.com/anoochit/publishing_studio/raw/master/screenshots/screenshot01.jpg" style="max-width: 100%" alt="Publishing Studio Screenshot" />
